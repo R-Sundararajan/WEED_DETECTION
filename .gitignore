@@ -1,0 +1,53 @@
+# 🔸 Python cache
+__pycache__/
+*.pyc
+
+# 🔸 Virtual environments
+venv/
+env/
+my_env/
+
+# 🔸 IDE
+.idea/
+.vscode/
+
+# 🔸 Model files (VERY IMPORTANT)
+*.pt
+*.pth
+
+# 🔸 Datasets (large files)
+Datasets/
+dataset/
+mpmc-weed/
+Weed.v1.yolov8/
+Sr_annotate/
+
+# 🔸 Output folders (training results)
+runs/
+results/
+
+# 🔸 Media files
+*.mp4
+*.avi
+*.mov
+
+# 🔸 Archives
+*.zip
+
+# 🔸 Logs
+*.log
+
+New_Folder/sundar-20251212T083415Z-3-001/
+New_Folder/Weed.v1i.yolov8/
+
+dataset/
+Sr_annotate/
+
+*.zip
+*.mp4
+*.pt
+
+runs/
+results/
+
+.env
